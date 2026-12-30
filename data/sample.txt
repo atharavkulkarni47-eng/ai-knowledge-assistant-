@@ -1,0 +1,10 @@
+Artificial Intelligence is a field of computer science.
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG retrieves relevant information from documents and provides
+context-aware answers using a language model.
+
+FAISS is a vector database used for similarity search.
+
+Gemini is Google's family of generative AI models.

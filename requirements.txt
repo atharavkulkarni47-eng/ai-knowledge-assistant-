@@ -1,0 +1,39 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# MCP SDK v2
+mcp[cli]>=2.0,<3.0
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+
+# Embeddings and vector database
+sentence-transformers
+faiss-cpu
+
+# Gemini
+google-genai
+
+# Frontend
+streamlit
+
+# Configuration and validation
+python-dotenv
+pydantic
+httpx
+
+# Document processing
+python-multipart
+pypdf
+docx2txt
+python-docx
+
+# Testing
+pytest
